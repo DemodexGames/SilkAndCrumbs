@@ -1,0 +1,11 @@
+# Keep downloaded and generated assets byte-for-byte intact on every OS.
+*.bin binary
+*.glb binary
+*.wasm binary
+*.webp binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.woff binary
+*.woff2 binary
